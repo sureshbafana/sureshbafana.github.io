@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sureshbafana.github.io/sitemap.xml
