@@ -239,7 +239,26 @@ html[data-theme=light] .zk{color:#b93d00}
 footer .r span{line-height:1.8}
 .fq{font:italic 500 clamp(20px,2.7vw,30px)/1.55 'Instrument Sans',system-ui,sans-serif;color:var(--soft2);text-align:center;max-width:30em;margin:0 auto 72px;padding:0;border:0}
 .fq cite{display:block;margin-top:26px;font:600 14px/1 'Instrument Sans',system-ui,sans-serif;font-style:normal;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
-</style></head><body>
+
+[hidden]{display:none!important}
+.seg{display:inline-flex;gap:4px;margin-top:30px;padding:4px;border:1px solid var(--bd);border-radius:99px;background:var(--bg2)}
+.seg button{all:unset;box-sizing:border-box;cursor:pointer;padding:12px 24px;border-radius:99px;font-weight:600;font-size:15px;color:var(--soft);transition:background .3s,color .3s}
+.seg button[aria-selected=true]{background:var(--acc);color:#140a04}
+.seg button:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.pnl:not([hidden]){animation:pin .5s ease}
+@keyframes pin{from{opacity:0;transform:translateY(10px)}}
+.lead2{color:var(--soft);max-width:38em;margin:14px 0 0}
+.gp{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;margin-top:22px}
+.steps div{display:flex;gap:16px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--line);color:var(--soft)}
+.steps b{color:var(--acc);font:800 15px Syne,'Arial Black',sans-serif}
+.apply{margin-top:36px;border:1px solid var(--bd);border-radius:18px;padding:clamp(22px,4vw,40px);background:var(--bg2)}
+.apply>h3{font-size:clamp(22px,3vw,30px)}
+.apply form{max-width:720px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+html[data-theme=light] .seg button[aria-selected=true]{color:#140a04}
+@media(max-width:900px){.gp{grid-template-columns:1fr}}
+@media(max-width:700px){.two{grid-template-columns:1fr}.seg{display:flex;width:100%}.seg button{flex:1;text-align:center;padding:12px 8px;font-size:14px}}
+html[data-theme=light] .k,html[data-theme=light] .soon,html[data-theme=light] .plan .tg,html[data-theme=light] #msg,html[data-theme=light] .zk,html[data-theme=light] li.on h3 small{color:#a63500;border-color:#a63500}</style></head><body>
 <div id="bar"></div><div id="glow"></div>
 <nav><b>Suresh Bafana</b><div><button class="th" id="th" type="button" aria-label="Switch to light mode"><span class="kn"><svg class="mo" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z" fill="currentColor"/></svg><svg class="su" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9l2.1 2.1M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span></button><a href="#story">Story</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#pod">Podcast</a><a href="#connect">Contact</a></div></nav>
 
@@ -279,12 +298,18 @@ footer .r span{line-height:1.8}
  <div class="int" id="int"></div></div></section>
 <section id="pricing"><div class="wrap">
  <p class="k">Pricing</p><h2 class="big rv">Simple pricing for growing brands.</h2>
+ <p style="color:var(--soft);max-width:38em;margin:22px 0 0">Choose the plan that fits your stage. Small businesses can pick a simple monthly package. Brands and companies that want to grow properly get a custom plan built around their goals.</p>
+ <div class="seg" role="tablist" aria-label="Pricing for">
+  <button type="button" role="tab" id="tab-small" data-t="small" aria-selected="true" aria-controls="pnl-small">Small businesses</button>
+  <button type="button" role="tab" id="tab-brands" data-t="brands" aria-selected="false" aria-controls="pnl-brands" tabindex="-1">Brands &amp; companies</button>
+ </div>
+ <div class="pnl" id="pnl-small" role="tabpanel" aria-labelledby="tab-small">
  <p style="color:var(--soft);max-width:36em;margin:22px 0 0">Choose a monthly package or order one piece at a time. All prices are starting prices; the final quote depends on your brand and what you need.</p>
  <h3 class="ph">Monthly packages</h3>
  <div class="plans">
   <div class="plan rv"><p class="pt">Start small and stay consistent</p><h3>Basic</h3><div class="pr">&#8377;3,999<small>per month, starting from</small></div><ul><li>1 reel for your brand</li><li>4 posters</li></ul><a class="btn mag" href="https://wa.me/919376374678?text=Hi%20Suresh,%20I%20am%20interested%20in%20the%20Basic%20monthly%20package." target="_blank" rel="noopener">Get Basic</a></div>
   <div class="plan pop rv"><span class="tg">Best value</span><p class="pt">Regular posting for a growing brand</p><h3>Standard</h3><div class="pr">&#8377;6,999<small>per month, starting from</small></div><ul><li>2 reels</li><li>6 posters</li><li>Posting on all your social media accounts</li></ul><a class="btn p mag" href="https://wa.me/919376374678?text=Hi%20Suresh,%20I%20am%20interested%20in%20the%20Standard%20monthly%20package." target="_blank" rel="noopener">Get Standard</a></div>
-  <div class="plan rv"><p class="pt">Complete content and account handling</p><h3>Premium</h3><div class="pr">&#8377;11,999<small>per month, starting from</small></div><ul><li>4 reels</li><li>8 posters</li><li>All social media account posts and handles managed</li></ul><a class="btn mag" href="https://wa.me/919376374678?text=Hi%20Suresh,%20I%20am%20interested%20in%20the%20Premium%20monthly%20package." target="_blank" rel="noopener">Get Premium</a></div>
+  <div class="plan rv"><p class="pt">Complete content and account handling</p><h3>Plus</h3><div class="pr">&#8377;11,999<small>per month, starting from</small></div><ul><li>4 reels</li><li>8 posters</li><li>All social media account posts and handles managed</li></ul><a class="btn mag" href="https://wa.me/919376374678?text=Hi%20Suresh,%20I%20am%20interested%20in%20the%20Plus%20monthly%20package." target="_blank" rel="noopener">Get Plus</a></div>
  </div>
  <h3 class="ph">One-time work</h3>
  <div class="singles">
@@ -293,6 +318,58 @@ footer .r span{line-height:1.8}
  </div>
  <p class="fine">Prices are in Indian rupees. Clients outside India can message me for a quote in their currency. Shooting at your location may cost extra, and I will tell you before I start.</p>
  <div class="cta-band rv"><div><h3>Not sure which package fits?</h3><p>Tell me about your brand and I will suggest the right one.</p></div><a class="btn p mag" href="https://wa.me/919376374678?text=Hi%20Suresh,%20please%20help%20me%20choose%20the%20right%20package." target="_blank" rel="noopener">Ask on WhatsApp</a></div>
+</div>
+<div class="pnl" id="pnl-brands" role="tabpanel" aria-labelledby="tab-brands" hidden>
+ <h3 class="ph">Growth Partnership</h3>
+ <p class="lead2">For brands and companies that want to grow properly on social media, with a clear plan, consistent content and honest reporting.</p>
+ <div class="gp">
+  <div class="plan pop">
+   <p class="pt">Built around your brand and goals</p>
+   <h3>Growth Partnership</h3>
+   <div class="pr">Custom quote<small>starting from &#8377;24,999 per month</small></div>
+   <ul>
+    <li>A content plan built around your brand and goals</li>
+    <li>Monthly content calendar, planned in advance</li>
+    <li>Reels and posters every month, quantity agreed with you</li>
+    <li>Posting and handling of your social media accounts</li>
+    <li>Monthly report on what worked and what to improve</li>
+    <li>Monthly review call</li>
+   </ul>
+   <a class="btn p mag" href="#apply">Apply for a plan</a>
+  </div>
+  <div class="plan">
+   <p class="pt">What you can expect</p>
+   <h3>A partner, not just a vendor</h3>
+   <ul>
+    <li>A clear plan and quote before any work starts</li>
+    <li>Consistent content, delivered on schedule</li>
+    <li>Honest reporting, even when results are slow</li>
+   </ul>
+   <p class="fine" style="margin:0 0 22px">I do not promise followers or sales, because nobody honestly can. I promise a clear plan, steady work and honest numbers.</p>
+   <p class="pt" style="margin:0">How we start</p>
+   <div class="steps">
+    <div><b>01</b><span>You apply using the form below.</span></div>
+    <div><b>02</b><span>A short call, so I understand your brand.</span></div>
+    <div><b>03</b><span>I send a plan and a quote built for your goals.</span></div>
+    <div><b>04</b><span>We start once you are happy with the plan.</span></div>
+   </div>
+  </div>
+ </div>
+ <div class="apply" id="apply">
+  <h3>Apply for a Growth Partnership</h3>
+  <p class="fine" style="margin:8px 0 22px">Tell me about your brand. I will reply on WhatsApp to set up a short call.</p>
+  <form id="ap">
+   <div class="two"><label>Your name<input name="name" required autocomplete="name"></label><label>Company or brand<input name="company" required autocomplete="organization"></label></div>
+   <label>Instagram or website<input name="link" placeholder="@yourbrand or yourbrand.com"></label>
+   <div class="two">
+    <label>Main goal<select name="goal"><option>More followers and reach</option><option>More sales or leads</option><option>Launch a new product</option><option>Build brand awareness</option><option>Other</option></select></label>
+    <label>Monthly budget<select name="budget"><option>Under &#8377;25,000</option><option>&#8377;25,000 to &#8377;50,000</option><option>&#8377;50,000 to &#8377;1,00,000</option><option>Above &#8377;1,00,000</option><option>Not sure yet</option></select></label>
+   </div>
+   <label>Anything else I should know?<textarea name="msg" rows="3"></textarea></label>
+   <div><button class="btn p mag" type="submit">Apply on WhatsApp</button></div>
+  </form>
+ </div>
+</div>
 </div></section>
 <section id="process"><div id="tl"><div class="wrap">
  <p class="k">How it works</p><h2 class="big rv">From first message to first post.</h2>
@@ -349,5 +426,11 @@ const apply=()=>{root.dataset.theme=t;paint(t);try{localStorage.setItem('th',t)}
 if(!document.startViewTransition||matchMedia('(prefers-reduced-motion:reduce)').matches){apply();return}
 const R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
 document.startViewTransition(apply).ready.then(()=>root.animate({clipPath:['circle(0px at '+x+'px '+y+'px)','circle('+R+'px at '+x+'px '+y+'px)']},{duration:750,easing:'ease-in-out',pseudoElement:'::view-transition-new(root)'}))};
+
+const tabs=[...document.querySelectorAll('.seg [role=tab]')];
+const showTab=id=>tabs.forEach(t=>{const on=t.dataset.t===id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;document.getElementById('pnl-'+t.dataset.t).hidden=!on});
+tabs.forEach((t,i)=>{t.onclick=()=>showTab(t.dataset.t);t.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();showTab(n.dataset.t)}}});
+if(location.hash==='#brands'){showTab('brands');setTimeout(()=>document.getElementById('pricing').scrollIntoView(),60)}
+$('#ap').onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);const t='Hi Suresh, I would like to apply for the Growth Partnership.\n\nName: '+d.get('name')+'\nCompany: '+d.get('company')+'\nInstagram or website: '+d.get('link')+'\nMain goal: '+d.get('goal')+'\nMonthly budget: '+d.get('budget')+'\nNotes: '+d.get('msg');window.open('https://wa.me/919376374678?text='+encodeURIComponent(t),'_blank','noopener')};
 </script>
 </body></html>
